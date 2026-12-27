@@ -2,15 +2,6 @@
 SEG2102 Database Management Systems - Final Assessment
 Topic: Database Encryption Techniques (NoSQL Benchmark Component)
 Lead Author: Darryl
-
-This script benchmarks MongoDB (NoSQL Document Store) using:
-  1. Unencrypted baseline collection
-  2. Application/Client-Side Field-Level Encryption (AES-256-GCM via PyCryptodome/cryptography)
-  3. SHA-256 HMAC hashing for searchable encrypted fields (blind index)
-
-Prerequisites:
-  pip install pymongo cryptography faker
-  Ensure MongoDB is running locally on mongodb://localhost:27017/
 """
 
 import os
